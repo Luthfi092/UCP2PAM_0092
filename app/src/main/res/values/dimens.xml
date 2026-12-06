@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Jarak (padding, margin, spacer) -->
+    <dimen name="spacing_tiny">4dp</dimen>
+    <dimen name="spacing_xsmall">6dp</dimen>
+    <dimen name="spacing_small">8dp</dimen>
+    <dimen name="spacing_compact">10dp</dimen>
+    <dimen name="spacing_medium">12dp</dimen>
+    <dimen name="spacing_regular">14dp</dimen>
+    <dimen name="spacing_large">16dp</dimen>
+    <dimen name="spacing_xlarge">20dp</dimen>
+    <dimen name="spacing_xxlarge">24dp</dimen>
+    <dimen name="spacing_huge">32dp</dimen>
+    <dimen name="list_bottom_padding">100dp</dimen>
+
+    <!-- Sudut membulat -->
+    <dimen name="corner_field">14dp</dimen>
+    <dimen name="corner_card">20dp</dimen>
+
+    <!-- Garis & indikator loading -->
+    <dimen name="border_width">1dp</dimen>
+    <dimen name="progress_stroke">2dp</dimen>
+    <dimen name="progress_size">22dp</dimen>
+
+    <!-- Ukuran komponen -->
+    <dimen name="button_height">52dp</dimen>
+    <dimen name="icon_small">18dp</dimen>
+    <dimen name="icon_state">36dp</dimen>
+    <dimen name="avatar_size">48dp</dimen>
+    <dimen name="avatar_large">84dp</dimen>
+    <dimen name="state_circle_size">72dp</dimen>
+    <dimen name="badge_padding_vertical">5dp</dimen>
+
+    <!-- Ukuran teks -->
+    <dimen name="text_logo">40sp</dimen>
+</resources>
